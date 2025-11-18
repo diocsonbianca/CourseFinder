@@ -1,0 +1,118 @@
+/* ------------------ GENERAL ------------------ */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5ecdcff;
+}
+
+/* Ensure full height for all pages */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* ------------------ HEADER ------------------ */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+/* Header text & buttons */
+header h3, header h4 {
+  margin: 0;
+}
+
+header .btn {
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+/* ------------------ CARDS ------------------ */
+.card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 03px 6px 16px rgba(17, 13, 13, 0.15);
+}
+
+.card-title {
+  font-weight: 700;
+}
+
+.card-text {
+  font-size: 0.9rem;
+}
+
+/* ------------------ MODALS ------------------ */
+.modal-body p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ------------------ BUTTONS ------------------ */
+button:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* ------------------ IMAGE ------------------ */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Rounded circular images with shadow */
+img.rounded-circle {
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 768px) {
+  header .search-bar {
+    display: none !important;
+  }
+
+  h1.display-4 {
+    font-size: 2.5rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .min-vh-100 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .d-flex.flex-column.flex-md-row {
+    flex-direction: column !important;
+    gap: 1rem;
+  }
+
+  .d-flex.justify-content-between.flex-wrap {
+    flex-direction: column !important;
+    gap: 0.5rem;
+  }
+}
+
+/* ------------------ FULL SCREEN & CONTAINERS ------------------ */
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.container-fluid, .container {
+  max-width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
